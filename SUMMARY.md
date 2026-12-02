@@ -26,3 +26,7 @@ Each of the three findings below was reproduced at the pinned upstream revision.
 | JFinBench | [An interrupted JSONL write can break evaluation resume](reports/jfinbench-resume-jsonl.md) | Not submitted |
 | TinySwallow-ChatUI | [Failed model initialization leaves the start button disabled](reports/tinyswallow-init-retry.md) | Not submitted |
 | CoffeeBench | [Failed runs are aggregated as successful results](reports/coffee-batch-failure.md) | Not submitted |
+
+## Re-audit
+
+The second pass rechecked the same 71 revisions and revisited the three existing reports. It added 8 findings with separate evidence limits. The [re-audit summary](RE-AUDIT.md) records the revised conclusions, a correction to the earlier JFinBench fix scope, and the extent of the repository-wide check.

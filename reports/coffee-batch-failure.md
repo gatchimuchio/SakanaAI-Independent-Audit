@@ -39,6 +39,14 @@ A caller relying on the process exit status or aggregate can treat failed seeds 
 
 Use the return value from `_run_one` to record a failed seed before reading its trajectory. Continue processing the remaining seeds and write the aggregate, then return a nonzero batch status if any launched seed failed. Under the same fixture, the patched batch exited with status `1`, preserved both failed trajectories, and retained the successful seed's result.
 
+## Re-audit
+
+A separate local fixture reproduced the results through the batch CLI. The original aggregate marked trajectory files from both failed children as loaded. The proposed change preserved each failed status, and the all-success control exited zero.
+
+With `--skip-completed` explicitly enabled, a run could reuse a trajectory recorded with a different day limit. The help defines completed runs by whether the trajectory file exists. This is a separate, documented branch and the batch failure finding concerns seeds that actually ran. [Flag definition](https://github.com/SakanaAI/CoffeeBench/blob/f862b2d83978d15af82709f7b08715e8949a6eba/coffeebench/experiment.py#L31-L36)
+
 ## Updates
 
 2026-12-02 — Published the finding against the pinned revision with the original and patched fixture results.
+
+2026-12-02 — Reproduced the failing-child path and confirmed the documented skip control separately.

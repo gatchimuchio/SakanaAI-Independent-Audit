@@ -37,6 +37,13 @@ An interrupted no-tools evaluation can repeat earlier model and judge calls or f
 
 Before reading completed IDs and appending, inspect an unterminated trailing record in binary mode. Preserve a valid record by writing its line terminator. Remove an incomplete trailing record so the associated item can be reevaluated normally. The proposed change passed all five cases above.
 
+## Re-audit
+
+A second test used the pinned evaluator, question grader, and score aggregator with fixed synthetic model responses. For torn ASCII and complete JSON with no line ending, repetition changed the synthetic CPA score from 100 to 50. The same fixture stayed at 100 after the proposed change. This shows a possible score effect under the tested responses.
+
+A broader newline control changed the assessment of the proposed fix. A file of two complete records delimited by CR alone was accepted without calls by the original universal-newline reader. The proposed binary-tail handling treated both records as one malformed record and reevaluated them. The originally tested single CR record still passed. A repair intended to preserve the full previous input range needs a delimiter-aware check that also preserves multiple CR-delimited records.
+
 ## Updates
 
 - 2026-12-02 — Published initial results for the pinned revision.
+- 2026-12-02 — Reproduced the effect through the scorer and added the proposed repair’s CR-only compatibility limit.

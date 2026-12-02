@@ -7,3 +7,16 @@ Each report documents one finding against a pinned upstream revision. Use the [r
 | `JFIN-001` | [JFinBench evaluation resume](jfinbench-resume-jsonl.md) | Reproduced |
 | `TS-INIT-RETRY` | [TinySwallow-ChatUI startup retry](tinyswallow-init-retry.md) | Reproduced |
 | `A-COFFEE-001` | [CoffeeBench batch failure handling](coffee-batch-failure.md) | Reproduced |
+
+## Re-audit reports
+
+| Finding ID | Report | Evidence |
+| --- | --- | --- |
+| `JFIN-002` | [Correction lines can be scored using the first answer](jfinbench-final-mcq-answer.md) | Reproduced |
+| `ALE-CSV-001` | [A failed problem can receive another problem’s metrics in CSV](ale-bench-missing-result-export.md) | Reproduced |
+| `ADLS-HELDOUT-001` | [A reused study ID can send an old champion to a new test split](autodiscols-held-out-lineage.md) | Reproduced |
+| `EDINET2D-001` | [Fiscal periods ending on February 29 and February 28 are not paired](edinet2dataset-leap-year-pair.md) | Reproduced |
+| `A-MLE-001` | [The default rubric-off flow marks a successful evaluation as failed](mle-rubric-off.md) | Reproduced |
+| `A-ARC-001` | [A custom budget can leave no checkpoint for the evaluator](arc-terminal-checkpoint.md) | Reproduced |
+| `SEARCHCAST-001` | [The reproduction guide selects series grouping using test scores](searchcast-test-selection.md) | Code-supported |
+| `TS-LOCAL-EGRESS` | [Default startup schedules dependency analytics and a version check](tinyswallow-local-startup-network.md) | Code-supported |

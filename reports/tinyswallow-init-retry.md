@@ -31,6 +31,11 @@ Upstream issue #2 concerned a particular WebLLM version combination and was addr
 
 Move the three DOM declarations into the enclosing function scope so the startup and recovery blocks can share the references. The proposed change passed the success, rejection, and retry checks.
 
+## Re-audit
+
+A fresh test loaded the pinned script with the model import replaced by a stub. It dispatched the actual registered click handler using the DOM IDs from the pinned page. The first rejection reproduced the escaped error and left the start button disabled. Moving only the three declarations restored the button and allowed a second click to enter chat. The test exercised application event wiring with a synthetic DOM and model engine.
+
 ## Updates
 
 - 2026-12-02 — Published initial results for the pinned revision.
+- 2026-12-02 — Reproduced the failure and candidate repair through the registered click handler.
