@@ -1,11 +1,28 @@
 # Audit summary
 
-**Publication status:** no findings or repository coverage have been published.
+## 2026-12-02 snapshot
+
+The GitHub REST inventory and the organization’s public repository listing agreed on 71 repositories, including six forks and zero archived repositories. The inventory was observed at 08:51 UTC. The audited commit for each repository matched its upstream default branch when checked again at the end of the review. [Source inventory](https://github.com/orgs/SakanaAI/repositories)
 
 ## Coverage
 
-The [repository inventory](repositories.jsonl) has no published snapshot yet. No coverage percentage or defect count is assessed here.
+| Review scope | Repositories |
+| --- | ---: |
+| Static review and selected local tests | 5 |
+| Static review | 64 |
+| Documentation-only repository | 2 |
+| Total | 71 |
+
+The local tests covered selected behavior in AutoDiscoLS, CoffeeBench, JFinBench, mle-bench-shinka-agent, and TinySwallow-ChatUI. Sudoku-Bench and neuroevolution-for-ai contained a README only at the reviewed commits. Full integration tests with real models or services, cross-platform validation, and replication of published research results were outside this snapshot’s test coverage.
+
+The [repository inventory](repositories.jsonl) records the upstream revisions, coverage, and report paths. The [coverage notes](coverage.jsonl) give the requirement, subject, purpose, and means in Japanese for each repository, with pinned source links.
 
 ## Findings
 
-No reports are listed yet. Each published entry will identify the finding, upstream repository and commit, evidence status, and any linked upstream response. See the [report index](reports/README.md) and [methodology](METHODOLOGY.md).
+Each of the three findings below was reproduced at the pinned upstream revision. The proposed changes passed the corresponding local regression checks.
+
+| Repository | Finding | Upstream reference |
+| --- | --- | --- |
+| JFinBench | [An interrupted JSONL write can break evaluation resume](reports/jfinbench-resume-jsonl.md) | Not submitted |
+| TinySwallow-ChatUI | [Failed model initialization leaves the start button disabled](reports/tinyswallow-init-retry.md) | Not submitted |
+| CoffeeBench | [Failed runs are aggregated as successful results](reports/coffee-batch-failure.md) | Not submitted |
