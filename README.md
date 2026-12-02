@@ -4,7 +4,7 @@ An independent engineering review of [Sakana AI's public GitHub repositories](ht
 
 The review focuses on software correctness and research reproducibility: whether public documentation, code, and published results agree, including when a documented workflow fails or resumes.
 
-**Publication status.** The published snapshot covers 71 pinned repositories. The [audit summary](SUMMARY.md) and [re-audit](RE-AUDIT.md) present the findings and their verification scope.
+**Publication status.** The published snapshot covers 71 pinned repositories. See the [audit summary](SUMMARY.md), [re-audit](RE-AUDIT.md) and [independent follow-up](FOLLOW-UP.md).
 
 ## Start here
 

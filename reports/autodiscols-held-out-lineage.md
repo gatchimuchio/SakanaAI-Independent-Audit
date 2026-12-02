@@ -38,3 +38,7 @@ Record the discovery's training bundle identity and candidate provenance in its 
 ## Updates
 
 - 2026-12-02 — Recorded the held-out provenance issue against the pinned revision.
+
+## Independent cache control
+
+A new fixture used the pinned study and champion selection routines. The first report passed an A-trained marker to the timing boundary with test bundle B. Swapping the bundles kept the same configuration fingerprint and passed that marker with test bundle A. After the sole discovery directory was moved outside the discovery glob, harvest returned no candidate and the report still selected the existing marker with A. The report timing boundary was stubbed, so speed and numerical quality were outside this control.

@@ -47,3 +47,11 @@ A broader newline control changed the assessment of the proposed fix. A file of 
 
 - 2026-12-02 — Published initial results for the pinned revision.
 - 2026-12-02 — Reproduced the effect through the scorer and added the proposed repair’s CR-only compatibility limit.
+
+## Independent delimiter and tail controls
+
+A new Windows 11 and Python 3.12.10 UTF-8 test ran the pinned CLI body, grader and aggregate with two synthetic CPA items and a local model stub. A delimiter-aware candidate located the trailing physical record using CR, LF or CRLF. It truncated only a malformed unterminated suffix. It kept a valid unterminated record intact unless a new result needed a separator, and read completed rows by iterating the text file.
+
+The candidate kept complete LF, CRLF, multi-record CR, mixed-delimiter, and unterminated final CR-format runs byte-for-byte unchanged when no item needed evaluation. Interrupted ASCII and UTF-8 tails, an unterminated valid record with an item pending, and an unterminated valid record longer than 8 KiB all converged to a stable file, zero repeated model calls, and unchanged synthetic scores on the second resume. The combined candidate passed all twelve scenarios including the two producer controls.
+
+The controls cover this local single-writer implementation. They do not establish behavior for simultaneous writers, power loss, other encodings or platform versions, or published scores.

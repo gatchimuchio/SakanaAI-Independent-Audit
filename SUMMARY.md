@@ -30,3 +30,7 @@ Each of the three findings below was reproduced at the pinned upstream revision.
 ## Re-audit
 
 The second pass rechecked the same 71 revisions and revisited the three existing reports. It added 8 findings with separate evidence limits. The [re-audit summary](RE-AUDIT.md) records the revised conclusions, a correction to the earlier JFinBench fix scope, and the extent of the repository-wide check.
+
+## Independent follow-up
+
+The [follow-up audit](FOLLOW-UP.md) rechecked all 71 revisions, traced the five previously unconfirmed entry links, and records 6 additional findings and corrections to earlier evidence.

@@ -39,3 +39,9 @@ A candidate selected the last matching answer marker by response position across
 ## Updates
 
 - 2026-12-02 — Initial report on the pinned revision.
+
+## Independent positive and negative controls
+
+The pinned grader also accepted the wrong final answer when an earlier answer was correct. `Answer: 2` followed by `Answer: 1` scored 1 for gold answer 2. The reversed ordering scored 0 for the same gold, including when the final line used a Japanese answer prefix and a full-width digit. This establishes both false positives and false negatives for the tested format.
+
+The position-only candidate corrected those examples. It also selected `Answer: 1` inside trailing prose after an explicit `Answer: 2` line. A separate line-bounded candidate selected the last whole answer line across supported prefixes and preserved the mocked malformed-answer fallback. It passed six explicit-answer cases, including quoted leading and trailing prose, and one malformed case. These are local grader controls. They do not establish how often the response forms occur in evaluation data. [Documented answer-line contract](https://github.com/SakanaAI/JFinBench/blob/63f02fa079442ee7b1657ad2307d934fe5fad475/README.md#L88-L95) · [Pinned extractor and grader](https://github.com/SakanaAI/JFinBench/blob/63f02fa079442ee7b1657ad2307d934fe5fad475/src/jfinbench/judges.py#L99-L140)

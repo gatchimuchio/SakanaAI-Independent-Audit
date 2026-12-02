@@ -38,3 +38,7 @@ Keep the problem ID with every value used for table export and preserve missing 
 ## Updates
 
 - 2026-12-02 — Recorded the CSV export issue against the pinned revision.
+
+## Independent CSV control
+
+A new Windows 11 run with Python 3.12.10 and pandas 3.0.6 passed synthetic per-problem results through the pinned aggregator and the CLI CSV-writing statements. With two problems and one missing rank/performance, the CSV put the observed 7 and 0.7 on both rows. With three problems and two observed values, export raised a length mismatch. The complete control retained each problem’s own values. The fixture covered export behavior, without running the judge.

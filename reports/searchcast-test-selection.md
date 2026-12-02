@@ -30,3 +30,7 @@ State the data split used for each selection decision. For an independent final 
 ## Updates
 
 - 2026-12-02 — Published the code-supported observation about the public reproduction procedure.
+
+## Independent test-window control
+
+A new index-tagged fixture exercised the pinned final comparison writer using the shipped Exchange row count and canonical split. All four output rows used targets beginning at zero-based index 6071 and ending at 7587. The scoring calculation was replaced by an index recorder. This confirms the CSV’s test-window provenance and leaves the protocol used for the paper’s table unverified.

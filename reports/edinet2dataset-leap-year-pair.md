@@ -38,3 +38,7 @@ Keep the year and month constraints and allow the precise February 29 to Februar
 ## Updates
 
 - 2026-12-02 — Initial report on the pinned revision.
+
+## Independent builder control
+
+A fresh local test ran the pinned builder over six synthetic company pairs. The original dropped the leap-day pair before parsing. The tested leap-day normalization placed it in the training output, retained the ordinary one-year pair and kept excluding the two-year gap. The parser and dataset writer were stubbed. Released dataset contents were outside this control.

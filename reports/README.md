@@ -20,3 +20,14 @@ Each report documents one finding against a pinned upstream revision. Use the [r
 | `A-ARC-001` | [A custom budget can leave no checkpoint for the evaluator](arc-terminal-checkpoint.md) | Reproduced |
 | `SEARCHCAST-001` | [The reproduction guide selects series grouping using test scores](searchcast-test-selection.md) | Code-supported |
 | `TS-LOCAL-EGRESS` | [Default startup schedules dependency analytics and a version check](tinyswallow-local-startup-network.md) | Code-supported |
+
+## Follow-up reports
+
+| Finding ID | Report |
+| --- | --- |
+| `ASV3-FINAL-METRIC-ID-001` | [Accepted final metric names can block paper preparation](ai-scientist-v3-final-metric-grounding.md) |
+| `JFIN-003` | [Valid JSONL responses can be re-evaluated after resume](jfinbench-unicode-jsonl-resume.md) |
+| `TRANS-PERM-001` | [Identical text can make the tested permutation count too small](transevalnia-permutation-count.md) |
+| `ALE-COST-001` | [Missing cost artifacts are reported as measured zero](ale-bench-missing-cost-export.md) |
+| `SEARCHCAST-FOLDS-001` | [Lookback candidates contribute different validation folds](searchcast-validation-fold-population.md) |
+| `EDINET2D-002` | [The documented inclusive split date goes to test](edinet2dataset-cutoff-equality.md) |
