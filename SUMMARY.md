@@ -34,3 +34,7 @@ The second pass rechecked the same 71 revisions and revisited the three existing
 ## Independent follow-up
 
 The [follow-up audit](FOLLOW-UP.md) rechecked all 71 revisions, traced the five previously unconfirmed entry links, and records 6 additional findings and corrections to earlier evidence.
+
+## December 3 re-audit
+
+The [December 3 re-audit](REVIEW-2026-12-03.md) adds 7 reproduced findings on unchanged upstream revisions and extends the AutoDiscoLS lineage evidence.

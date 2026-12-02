@@ -31,3 +31,15 @@ Each report documents one finding against a pinned upstream revision. Use the [r
 | `ALE-COST-001` | [Missing cost artifacts are reported as measured zero](ale-bench-missing-cost-export.md) |
 | `SEARCHCAST-FOLDS-001` | [Lookback candidates contribute different validation folds](searchcast-validation-fold-population.md) |
 | `EDINET2D-002` | [The documented inclusive split date goes to test](edinet2dataset-cutoff-equality.md) |
+
+## December 3 reports
+
+| Finding ID | Report |
+| --- | --- |
+| `EDINET-INDUSTRY-SPLIT-001` | [Industry prediction requests the training split](edinet-industry-train-split.md) |
+| `EDINET-INDUSTRY-PATH-001` | [The documented leaderboard misses default prediction outputs](edinet-industry-leaderboard-default-path.md) |
+| `JFIN-004` | [A changed run configuration can label reused scores as new](jfinbench-resume-configuration.md) |
+| `A-ARC-002` | [Rewritten checkpoints can inherit earlier scores](arc-checkpoint-score-cache.md) |
+| `TS-CHAT-OWNER-001` | [An older stream can overwrite a replacement chat](tinyswallow-title-reset-stream.md) |
+| `TRANS-WINNER-001` | [Unparsed responses count as winning translators](transevalnia-missing-winner.md) |
+| `KAMON-PRED-JOIN-001` | [Reordered predictions can change identity-dependent scores](kamonbench-prediction-metadata-order.md) |
