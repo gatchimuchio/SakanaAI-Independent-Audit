@@ -43,3 +43,15 @@ Each report documents one finding against a pinned upstream revision. Use the [r
 | `TS-CHAT-OWNER-001` | [An older stream can overwrite a replacement chat](tinyswallow-title-reset-stream.md) |
 | `TRANS-WINNER-001` | [Unparsed responses count as winning translators](transevalnia-missing-winner.md) |
 | `KAMON-PRED-JOIN-001` | [Reordered predictions can change identity-dependent scores](kamonbench-prediction-metadata-order.md) |
+
+## December 17 Sakana Code reports
+
+| Finding ID | Report | Evidence |
+| --- | --- | --- |
+| `SAK-CODE-001` | [Headless stdout can contain intermediate and interrupted responses](sakanacode-headless-stdout.md) | Code-supported |
+| `SAK-CODE-002` | [An interrupted manual compaction can report normal completion](sakanacode-compaction-cancel.md) | Code-supported |
+| `SAK-CODE-003` | [A failed headless run can save intermediate text as its final answer](sakanacode-output-on-failure.md) | Code-supported |
+| `SAK-CODE-004` | [A completed empty-output tool event can retain in_progress status](sakanacode-empty-tool-status.md) | Code-supported |
+| `SAK-CODE-005` | [AGENTS.md loader example names an obsolete configuration section](sakanacode-middleware-config-doc.md) | Code-supported |
+
+See the [December 17 review](../REVIEW-2026-12-17-SAKANACODE.md) for scope, engineering observations, and exclusions.
