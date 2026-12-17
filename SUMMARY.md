@@ -38,3 +38,7 @@ The [follow-up audit](FOLLOW-UP.md) rechecked all 71 revisions, traced the five 
 ## December 3 re-audit
 
 The [December 3 re-audit](REVIEW-2026-12-03.md) adds 7 reproduced findings on unchanged upstream revisions and extends the AutoDiscoLS lineage evidence.
+
+## December 17 Sakana Code review
+
+The [Sakana Code engineering review](REVIEW-2026-12-17-SAKANACODE.md) adds a separate partial static review at pinned upstream revision `c43d8eedd82b9f3644869eb8658899b59e82ba4f`. Five documentation or state-contract inconsistencies are classified as Code-supported (not reproduced), including one pre-existing upstream issue. Additional engineering observations and audit limitations are distinguished from findings. The December 2 inventory remains the original 71-repository snapshot.
